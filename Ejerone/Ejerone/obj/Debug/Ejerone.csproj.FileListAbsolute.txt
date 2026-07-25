@@ -1,0 +1,20 @@
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\bin\Debug\Ejerone.exe.config
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\bin\Debug\Ejerone.exe
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\bin\Debug\Ejerone.pdb
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\obj\Debug\Ejerone.csproj.AssemblyReference.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\obj\Debug\Ejerone.Properties.Resources.resources
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\obj\Debug\Ejerone.csproj.GenerateResource.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\obj\Debug\Ejerone.csproj.CoreCompileInputs.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\obj\Debug\Ejerone.exe
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\obj\Debug\Ejerone.pdb
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone\Ejerone\obj\Debug\Ejerone.Form1.resources
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\bin\Debug\Ejerone.exe.config
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\bin\Debug\Ejerone.exe
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\bin\Debug\Ejerone.pdb
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\obj\Debug\Ejerone.csproj.AssemblyReference.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\obj\Debug\Ejerone.Form1.resources
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\obj\Debug\Ejerone.Properties.Resources.resources
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\obj\Debug\Ejerone.csproj.GenerateResource.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\obj\Debug\Ejerone.csproj.CoreCompileInputs.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\obj\Debug\Ejerone.exe
+C:\Users\HP-ZBOOK\Desktop\POO\Ejerone - copia\Ejerone\obj\Debug\Ejerone.pdb
